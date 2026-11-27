@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Pure Series
 // @namespace    https://github.com/squarezhong/pure-series
-// @version      1.0.3
+// @version      1.0.4
 // @description  一次安装，按站点自动启用 Pure 系列网页净化脚本。
 // @author       squarezhong
 // @homepageURL  https://github.com/squarezhong/pure-series
@@ -2645,8 +2645,8 @@ pureSeriesRun({"id":"pure-weibo/pure-weibo.user.js","matches":[["https","weibo.c
 }).call(this, api.get, api.set, api.listen, api.menu);
 });
 
-// Source: https://github.com/squarezhong/pure-zhihu/blob/aee88f74411a71f0f982b8c67318b925611f6f0a/pure-zhihu.user.js
-// Original metadata: {"name":["Pure Zhihu"],"author":["squarezhong"],"namespace":["https://github.com/squarezhong/pure-zhihu"],"version":["0.4.10"],"description":["大幅简化知乎：默认进入关注流，隐藏广告、顶栏噪音和指定侧栏模块；严格模式过滤赞同动态及折叠动态入口。"],"homepageURL":["https://github.com/squarezhong/pure-zhihu"],"supportURL":["https://github.com/squarezhong/pure-zhihu/issues"],"updateURL":["https://raw.githubusercontent.com/squarezhong/pure-zhihu/main/pure-zhihu.user.js"],"downloadURL":["https://raw.githubusercontent.com/squarezhong/pure-zhihu/main/pure-zhihu.user.js"],"match":["https://*.zhihu.com/*"],"run-at":["document-start"],"grant":["GM_getValue","GM_setValue","GM_registerMenuCommand"]}
+// Source: https://github.com/squarezhong/pure-zhihu/blob/636b56a5590847ae1fbcf9fd23c7bf0d24c55df6/pure-zhihu.user.js
+// Original metadata: {"name":["Pure Zhihu"],"author":["squarezhong"],"namespace":["https://github.com/squarezhong/pure-zhihu"],"version":["0.4.11"],"description":["大幅简化知乎：默认进入关注流，隐藏广告、顶栏噪音和指定侧栏模块；严格模式过滤赞同动态及折叠动态入口。"],"homepageURL":["https://github.com/squarezhong/pure-zhihu"],"supportURL":["https://github.com/squarezhong/pure-zhihu/issues"],"updateURL":["https://raw.githubusercontent.com/squarezhong/pure-zhihu/main/pure-zhihu.user.js"],"downloadURL":["https://raw.githubusercontent.com/squarezhong/pure-zhihu/main/pure-zhihu.user.js"],"match":["https://*.zhihu.com/*"],"run-at":["document-start"],"grant":["GM_getValue","GM_setValue","GM_registerMenuCommand"]}
 pureSeriesRun({"id":"pure-zhihu/pure-zhihu.user.js","matches":[["https","*.zhihu.com","^/.*$"]],"excludes":[],"noframes":false,"runAt":"document-start"}, function (api) {
 (function (GM_getValue, GM_setValue, GM_addValueChangeListener, GM_registerMenuCommand) {
 (function () {
@@ -2720,7 +2720,7 @@ pureSeriesRun({"id":"pure-zhihu/pure-zhihu.user.js","matches":[["https","*.zhihu
       if (!target) return;
       const style = document.createElement('style');
       style.id = STYLE_ID;
-      style.dataset.pureZhihuVersion = '0.4.10';
+      style.dataset.pureZhihuVersion = '0.4.11';
       style.textContent = `
         ${AD_MODULES.split(', ').map((selector) => `html.${ACTIVE_CLASS} ${selector}`).join(',\n')} {
           display: none !important;
@@ -2891,8 +2891,8 @@ pureSeriesRun({"id":"pure-zhihu/pure-zhihu.user.js","matches":[["https","*.zhihu
   }
 
   function cleanSidebarBlocks() {
-    // Scope by modules, not every text node in the document or screen coordinates.
-    const candidates = document.querySelectorAll(`${SIDEBAR_ROOTS}, .HotSearchCard, .KfeCollection-CreateSaltCard, .Card`);
+    // Generic cards can contain the same text, e.g. “付费咨询” in an income chart legend.
+    const candidates = document.querySelectorAll(`${SIDEBAR_ROOTS}, .HotSearchCard, .KfeCollection-CreateSaltCard`);
     const titles = new Set();
     candidates.forEach((candidate) => {
       if (candidate.closest(CONTENT_ROOTS)) return;

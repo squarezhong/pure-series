@@ -1,5 +1,5 @@
 {
-  "version": "1.0.3",
+  "version": "1.0.4",
   "sources": [
     {
       "id": "pure-bilibili/pure-bilibili.user.js",
@@ -472,9 +472,9 @@
       "id": "pure-zhihu/pure-zhihu.user.js",
       "repository": "squarezhong/pure-zhihu",
       "path": "pure-zhihu.user.js",
-      "commit": "aee88f74411a71f0f982b8c67318b925611f6f0a",
-      "blob": "01badd27a8a6c7507cf6309dfd044e359805c812",
-      "sha256": "2b5da9e4b9eab98e5085ba57a51d58e027a8b993c4d718d11d150a46a4d64cf3",
+      "commit": "636b56a5590847ae1fbcf9fd23c7bf0d24c55df6",
+      "blob": "87ac61a5832e9d29c30392fa11824fedd7367d8c",
+      "sha256": "9b7e2faecc1bcf820dfd316af920742bad88065167068b90b9ce919c22a0b172",
       "metadata": {
         "name": [
           "Pure Zhihu"
@@ -486,7 +486,7 @@
           "https://github.com/squarezhong/pure-zhihu"
         ],
         "version": [
-          "0.4.10"
+          "0.4.11"
         ],
         "description": [
           "大幅简化知乎：默认进入关注流，隐藏广告、顶栏噪音和指定侧栏模块；严格模式过滤赞同动态及折叠动态入口。"

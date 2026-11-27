@@ -2,7 +2,7 @@
 
 一次安装，按站点自动启用 Pure 系列网页净化脚本。
 
-**[安装 Pure Series](https://raw.githubusercontent.com/squarezhong/pure-series/main/pure-series.user.js)** · 当前聚合版本：`1.0.3` · 包含 8 个脚本
+**[安装 Pure Series](https://raw.githubusercontent.com/squarezhong/pure-series/main/pure-series.user.js)** · 当前聚合版本：`1.0.4` · 包含 8 个脚本
 
 ## 安装与更新
 
@@ -23,6 +23,6 @@
 | Pure Rednote | 0.1.2 | [squarezhong/pure-rednote](https://github.com/squarezhong/pure-rednote/blob/b9a0ab6acd91d25d9f96f03dbaa9157ee04c6f25/pure-rednote.user.js) |
 | Pure Twitter | 0.1.1 | [squarezhong/pure-twitter](https://github.com/squarezhong/pure-twitter/blob/703bc20237092a8dc3d2348a474e79557301b787/pure-twitter.user.js) |
 | Pure Weibo | 0.1.0 | [squarezhong/pure-weibo](https://github.com/squarezhong/pure-weibo/blob/a4bae2227d775028e75734dba7121a3860402fe4/pure-weibo.user.js) |
-| Pure Zhihu | 0.4.10 | [squarezhong/pure-zhihu](https://github.com/squarezhong/pure-zhihu/blob/aee88f74411a71f0f982b8c67318b925611f6f0a/pure-zhihu.user.js) |
+| Pure Zhihu | 0.4.11 | [squarezhong/pure-zhihu](https://github.com/squarezhong/pure-zhihu/blob/636b56a5590847ae1fbcf9fd23c7bf0d24c55df6/pure-zhihu.user.js) |
 
 完整来源记录见 [sources.json](sources.json)。
